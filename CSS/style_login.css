@@ -40,8 +40,7 @@ br {
     width: 52%;
     /* position: relative; */
 
-    background-image: linear-gradient(180deg, rgba(13, 30, 58, 0.82) 0%, rgba(15, 76, 92, 0.85) 100%),
-                url('/Images/loginpannel.jpg');
+    background-image: linear-gradient(180deg, rgba(13, 30, 58, 0.82) 0%, rgba(15, 76, 92, 0.85) 100%), url('/Images/loginpannel.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -181,7 +180,17 @@ br {
 
 .error {
     color: red;
-    font-size: 12px;
-    margin-top: -15px;
-    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+.link {
+    hover {
+        text-decoration: underline;
+    }
+
+    visited {
+        color: #db4cab;
+    }
+
+    color: #269fb1;
 }
