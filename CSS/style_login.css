@@ -22,6 +22,7 @@ html, body {
 tr {
     height: 100%;
 }
+
 td {
     vertical-align: middle;
     padding: 0;
@@ -62,6 +63,7 @@ br {
     justify-content: center;
     margin: 0;
 }
+
 #logo2 {
     position: absolute;
     top: 6%;
@@ -162,11 +164,13 @@ br {
         
         transition: background-color 0.3s ease;
     }
+
     input[type="submit"]:hover {
         background-color: #1e7a8c;
         text-decoration: underline;
     }
-    a{
+
+    a {
         color: #269fb1;
         text-decoration: none;
         font-size: 13px;
@@ -175,32 +179,9 @@ br {
     }
 }
 
-#pageswitcher {
-    position: fixed;
-    bottom: 8px;
-    left: 50%;
-    transform: translateX(-50%);
-    display: flex;
-    gap: 4px;
-    padding: 6px;
-    background-color: #162a45;
-    border-radius: 14px;
-    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
-
-    a {
-        padding: 8px 14px;
-        border-radius: 8px;
-        font-size: 10px;
-        font-weight: 600;
-        color: #cbd5e1;
-    }
-
-    a:hover {
-        color: #ffffff;
-    }
-
-    a.current {
-        background-color: #ffffff;
-        color: #0f172a;
-    }
+.error {
+    color: red;
+    font-size: 12px;
+    margin-top: -15px;
+    margin-bottom: 10px;
 }
