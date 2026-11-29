@@ -54,7 +54,7 @@
                             <legend>Find Your Next Journey</legend>
                             <p>Search Tours</p>
                             <table id="searchtable">
-                                <form method="get" onsubmit="return search(form);" novalidate>
+                                <form method="get" onsubmit="return search(this);" novalidate>
                                     <tr>
                                         <td><label for="destination">Destination</label></td>
                                         <td><label for="max_budget">Max Budget</label></td>
@@ -78,7 +78,7 @@
                                             </select>
                                         </td>
                                         <td>
-                                            <input type="button" id="searchbtn" value="Search">
+                                            <input type="submit" id="searchbtn" value="Search">
                                         </td>
                                     </tr>
                                 </form>
