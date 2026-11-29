@@ -42,7 +42,7 @@ br {
     /* position: relative; */
 
     background-image: linear-gradient(180deg, rgba(13, 30, 58, 0.82) 0%, rgba(15, 76, 92, 0.85) 100%),
-                url('/Images/loginpannel.jpg');
+                url('/Images/img001.jpg');
     background-repeat: no-repeat;
     background-size: cover;
     background-position: center;
@@ -192,4 +192,9 @@ br {
         margin-bottom: 0px;
         text-align: center;
     }
+}
+
+.error {
+    color: red;
+    font-size: 15px;
 }

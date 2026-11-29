@@ -1,10 +1,10 @@
 function validateReg(form) {
-    const fname = form.first_name.value();
-    const lname = form.last_name.value();
-    const mail = form.user_mail.value();
-    const password = form.user_password.value();
-    const confirm_password = form.confirm_password.value();
-    const role = form.role.value();
+    const fname = form.first_name.value;
+    const lname = form.last_name.value;
+    const mail = form.user_mail.value;
+    const password = form.user_password.value;
+    const confirm_password = form.confirm_password.value;
+    const role = form.role.value;
 
     const error1 = document.getElementById("error1");
     const error2 = document.getElementById("error2");
@@ -12,7 +12,8 @@ function validateReg(form) {
     const error4 = document.getElementById("error4");
     const error5 = document.getElementById("error5");
     const error6 = document.getElementById("error6");
-    const isValid = true;
+
+    let isValid = true;
     const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
 
     // Check First Name
