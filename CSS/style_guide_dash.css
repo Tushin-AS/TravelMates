@@ -11,20 +11,18 @@
 
 #rightcolumn {
     vertical-align: top;
-
-    fieldset + fieldset {
-        margin-top: 16px;
-    }
 }
 
-/* Manage Trip card */
+#guidelines {
+    margin-bottom: 16px;
+}
+
 #updatebtn {
     width: 100%;
     margin-top: 4px;
     padding: 14px;
 }
 
-/* Add Note button sits in the top right of the Guidelines card */
 #addnotebtn {
     position: absolute;
     top: 18px;
