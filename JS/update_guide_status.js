@@ -1,9 +1,6 @@
 function updateStatus(form) {
 
     const selectedPackage = form.sel_p.value;
-
-    const package = form.sel_p.value;
-
     const status = form.status.value;
 
     const error1 = document.getElementById("error1");
