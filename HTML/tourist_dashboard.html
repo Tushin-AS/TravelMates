@@ -16,8 +16,8 @@
             <ul id="dashboardlist">
                 <li class="active"><a href="touristdashboard.html">Dashboard</a></li>
                 <li><a href="#">Search Tours</a></li>
-                <li><a href="#">My Bookings</a></li>
-                <li><a href="#">Reviews</a></li>
+                <li><a href="tour_booking.html">My Bookings</a></li>
+                <li><a href="review_tourist.html">Reviews</a></li>
                 <li><a href="#">Profile</a></li>
                 <li><a href="login_page.html">Logout</a></li>
             </ul>
@@ -54,32 +54,34 @@
                             <legend>Find Your Next Journey</legend>
                             <p>Search Tours</p>
                             <table id="searchtable">
-                                <tr>
-                                    <td><label for="destination">Destination</label></td>
-                                    <td><label for="max_budget">Max Budget</label></td>
-                                    <td></td>
-                                </tr>
-                                <tr>
-                                    <td>
-                                        <select name="destination" id="destination">
-                                            <option value="">All Destinations</option>
-                                            <option value="bali">Bali, Indonesia</option>
-                                            <option value="switzerland">Switzerland</option>
-                                            <option value="thailand">Thailand</option>
-                                        </select>
-                                    </td>
-                                    <td>
-                                        <select name="max_budget" id="max_budget">
-                                            <option value="">Any Budget</option>
-                                            <option value="500">Under $500</option>
-                                            <option value="800">Under $800</option>
-                                            <option value="1000">Under $1000</option>
-                                        </select>
-                                    </td>
-                                    <td>
-                                        <input type="button" id="searchbtn" value="Search">
-                                    </td>
-                                </tr>
+                                <form method="get" onsubmit="return search(form);" novalidate>
+                                    <tr>
+                                        <td><label for="destination">Destination</label></td>
+                                        <td><label for="max_budget">Max Budget</label></td>
+                                        <td></td>
+                                    </tr>
+                                    <tr>
+                                        <td>
+                                            <select name="destination" id="destination">
+                                                <option value="">All Destinations</option>
+                                                <option value="bali">Bali, Indonesia</option>
+                                                <option value="switzerland">Switzerland</option>
+                                                <option value="thailand">Thailand</option>
+                                            </select>
+                                        </td>
+                                        <td>
+                                            <select name="max_budget" id="max_budget">
+                                                <option value="">Any Budget</option>
+                                                <option value="500">Under $500</option>
+                                                <option value="800">Under $800</option>
+                                                <option value="1000">Under $1000</option>
+                                            </select>
+                                        </td>
+                                        <td>
+                                            <input type="button" id="searchbtn" value="Search">
+                                        </td>
+                                    </tr>
+                                </form>
                             </table>
                         </fieldset>
                     </td>
@@ -164,5 +166,7 @@
                 </tr>
             </table>
         </div>
+
+        <script src="validate_tourist_dash.js"></script>
     </body>
 </html>
