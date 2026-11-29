@@ -22,7 +22,7 @@
                 <li><a href="#">Upload Status</a></li>
                 <li><a href="#">Guidelines</a></li>
                 <li><a href="#">Profile</a></li>
-                <li><a href="login.html">Logout</a></li>
+                <li><a href="login_page.html">Logout</a></li>
             </ul>
 
             <div id="sidebaruser">
@@ -97,20 +97,27 @@
                         <fieldset id="managetrip">
                             <legend>Manage Trip</legend>
                             <p>Update Tour Status</p>
-                            <label for="sel_p">Select Package</label>
-                            <select name="sel_p" id="sel_p">
-                                <option value="bali">Bali Adventure</option>
-                                <option value="switzerland">Switzerland Trip</option>
-                                <option value="thailand">Thailand Explorer</option>
-                            </select>
-                            <label for="sel_sta">Select Status</label>
-                            <select name="sel_sta" id="sel_sta">
-                                <option value="scheduled">Scheduled</option>
-                                <option value="inprogress" selected>In Progress</option>
-                                <option value="completed">Completed</option>
-                                <option value="delayed">Delayed</option>
-                            </select>
-                            <input type="button" id="updatebtn" value="Update Status">
+                            <form onsubmit="return updateStatus(this);" novalidate>
+                                <label for="sel_p">Packages</label>
+                                <span id="error1" class="error"></span>
+                                <select name="sel_p" id="sel_p">
+                                    <option value"">Select Package</option>
+                                    <option value="bali">Bali Adventure</option>
+                                    <option value="switzerland">Switzerland Trip</option>
+                                    <option value="thailand">Thailand Explorer</option>
+                                </select>
+
+                                <label for="status">Status</label>
+                                <span id="error2" class="error"></span>
+                                <select name="status" id="status">
+                                    <option value"">Select Status</option>
+                                    <option value="scheduled">Scheduled</option>
+                                    <option value="inprogress" selected>In Progress</option>
+                                    <option value="completed">Completed</option>
+                                    <option value="delayed">Delayed</option>
+                                </select>
+                                <input type="button" id="updatebtn" value="Update Status">
+                            </form>
                         </fieldset>
                     </td>
 
@@ -146,5 +153,7 @@
                 </tr>
             </table>
         </div>
+
+        <script src="/JS/update_guide_status.js"></script>
     </body>
 </html>
