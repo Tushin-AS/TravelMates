@@ -12,6 +12,12 @@ function updateStatus(form) {
     let isValid = true;
 
     if (selectedPackage === "") {
+
+    
+    isValid = true;
+
+    if (selectedPackage === "") {
+
         error1.innerHTML = "Please select a package.";
         isValid = false;
     }
@@ -22,4 +28,5 @@ function updateStatus(form) {
     }
 
     return isValid;
+}
 }
