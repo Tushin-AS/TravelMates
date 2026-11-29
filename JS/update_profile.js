@@ -32,7 +32,10 @@ function updateProfile(form) {
     }
 
     // Check Phone
-    if (phone !== "" && !/^\d{11}$/.test(phone)) {
+    if (phone !== "") {
+        error3.innerHTML = "Please enter a phone number.";
+        isValid = false;
+    } else if(!/^\d{11}$/.test(phone)) {
         error3.innerHTML = "Please enter a valid 11-digit phone number.";
         isValid = false;
     }
@@ -79,7 +82,7 @@ function updatePassword(form) {
         const lowercaseRegex = /[a-z]/;
         const digitRegex = /\d/;
         const specialCharRegex = /[!@#$%^&*(),.?":{}|<>]/;
-        
+
         if (!uppercaseRegex.test(new_password)) {
             error5.innerHTML = "New password must contain at least one uppercase letter.";
             isValid = false;
@@ -106,4 +109,6 @@ function updatePassword(form) {
         error6.innerHTML = "Passwords do not match.";
         isValid = false;
     }
+
+    return isValid;
 }
