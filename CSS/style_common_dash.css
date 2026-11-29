@@ -273,7 +273,7 @@ select:focus {
 }
 
 /* Buttons (dark navy by default) */
-input[type="button"] {
+input[type="submit"] {
     background-color: #162a45;
     color: #ffffff;
     border: 1px solid #162a45;
@@ -285,26 +285,26 @@ input[type="button"] {
     transition: background-color 0.2s ease;
 }
 
-input[type="button"]:hover {
+input[type="submit"]:hover {
     background-color: #0f1d33;
 }
 
-input[type="button"].btnteal {
+input[type="submit"].btnteal {
     background-color: #269fb1;
     border-color: #269fb1;
 }
 
-input[type="button"].btnteal:hover {
+input[type="submit"].btnteal:hover {
     background-color: #1e7a8c;
 }
 
-input[type="button"].btnlight {
+input[type="submit"].btnlight {
     background-color: #ffffff;
     border-color: #e2e8f0;
     color: #334155;
 }
 
-input[type="button"].btnlight:hover {
+input[type="submit"].btnlight:hover {
     background-color: #f1f5f9;
 }
 
