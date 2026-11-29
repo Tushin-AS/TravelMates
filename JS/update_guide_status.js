@@ -1,13 +1,26 @@
 function updateStatus(form) {
+
+    const selectedPackage = form.sel_p.value;
+
     const package = form.sel_p.value;
+
     const status = form.status.value;
 
     const error1 = document.getElementById("error1");
     const error2 = document.getElementById("error2");
+
+    error1.innerHTML = "";
+    error2.innerHTML = "";
+    
+    let isValid = true;
+
+    if (selectedPackage === "") {
+
     
     isValid = true;
 
     if (package === "") {
+
         error1.innerHTML = "Please select a package.";
         isValid = false;
     }
