@@ -19,22 +19,7 @@ a {
     color: inherit;
 }
 
-/* Shared round avatar */
-.avatar {
-    width: 38px;
-    height: 38px;
-    border-radius: 50%;
-    background-color: #269fb1;
-    color: #ffffff;
-    font-size: 15px;
-    font-weight: 600;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    flex-shrink: 0;
-}
-
-/* ---------- 1. Sidebar ---------- */
+/* ---------- Sidebar ---------- */
 #dashboardoption {
     grid-row: 1 / 3;
     grid-column: 1 / 2;
@@ -57,21 +42,17 @@ a {
     width: 38px;
     height: 38px;
     font-size: 22px;
-    font-weight: 700;
-    color: #ffffff;
     background-color: #269fb1;
     border-radius: 10px;
     display: flex;
     align-items: center;
     justify-content: center;
-    flex-shrink: 0;
 }
 
 #logo2 {
     font-size: 14px;
     font-weight: 600;
     line-height: 1.2;
-    color: #ffffff;
 }
 
 #dashboardlist {
@@ -79,28 +60,26 @@ a {
     display: flex;
     flex-direction: column;
     gap: 6px;
+}
 
-    li a {
-        display: block;
-        padding: 12px 16px;
-        border-radius: 8px;
-        font-size: 13px;
-        font-weight: 500;
-        color: #94a3b8;
-        cursor: pointer;
-        transition: background-color 0.2s ease, color 0.2s ease;
-    }
+#dashboardlist a {
+    display: block;
+    padding: 12px 16px;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 500;
+    color: #94a3b8;
+}
 
-    li a:hover {
-        background-color: rgba(255, 255, 255, 0.05);
-        color: #ffffff;
-    }
+#dashboardlist a:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+    color: #ffffff;
+}
 
-    li.active a {
-        background-color: #17324d;
-        color: #ffffff;
-        font-weight: 600;
-    }
+#dashboardlist .active a {
+    background-color: #17324d;
+    color: #ffffff;
+    font-weight: 600;
 }
 
 #sidebaruser {
@@ -110,20 +89,33 @@ a {
     gap: 10px;
     padding: 16px 8px 0 8px;
     border-top: 1px solid rgba(255, 255, 255, 0.08);
-
-    #sidebarname {
-        font-size: 12px;
-        font-weight: 600;
-        color: #ffffff;
-    }
-
-    #sidebarstatus {
-        font-size: 10px;
-        color: #64748b;
-    }
 }
 
-/* ---------- 2. Top header ---------- */
+#sidebarname {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+#sidebarstatus {
+    font-size: 10px;
+    color: #64748b;
+}
+
+/* round letter used in sidebar and header */
+.avatar {
+    width: 38px;
+    height: 38px;
+    border-radius: 50%;
+    background-color: #269fb1;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 600;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+/* ---------- Header ---------- */
 .header {
     grid-row: 1 / 2;
     grid-column: 2 / 3;
@@ -133,43 +125,43 @@ a {
     align-items: center;
     justify-content: space-between;
     border-bottom: 1px solid #f1f5f9;
+}
 
-    h4 {
-        font-size: 10px;
-        text-transform: uppercase;
-        letter-spacing: 0.8px;
-        color: #0d9488;
-        font-weight: 700;
-        margin-bottom: 2px;
-    }
+.header h4 {
+    font-size: 10px;
+    text-transform: uppercase;
+    letter-spacing: 0.8px;
+    color: #0d9488;
+    margin-bottom: 2px;
+}
 
-    h3 {
-        font-size: 22px;
-        font-weight: 500;
-        color: #0f172a;
-    }
+.header h3 {
+    font-size: 22px;
+    font-weight: 500;
+    color: #0f172a;
 }
 
 #headeruser {
     display: flex;
     align-items: center;
     gap: 14px;
+}
 
-    #welcometext {
-        font-size: 9px;
-        color: #94a3b8;
-    }
+#welcometext {
+    font-size: 9px;
+    color: #94a3b8;
+}
 
-    #welcomename {
-        font-size: 11px;
-        font-weight: 700;
-        color: #0f172a;
-    }
+#welcomename {
+    font-size: 11px;
+    font-weight: 700;
+    color: #0f172a;
 }
 
 #notifybtn {
     width: 38px;
     height: 38px;
+    padding: 0;
     background-color: #ffffff;
     border: 1px solid #e2e8f0;
     border-radius: 8px;
@@ -178,11 +170,7 @@ a {
     cursor: pointer;
 }
 
-#notifybtn:hover {
-    background-color: #f1f5f9;
-}
-
-/* ---------- 3. Main content ---------- */
+/* ---------- Main content ---------- */
 #maincontent {
     grid-row: 2 / 3;
     grid-column: 2 / 3;
@@ -198,11 +186,7 @@ a {
     border-spacing: 0 20px;
 }
 
-#layouttable > tbody > tr > td {
-    padding: 0;
-}
-
-/* Cards */
+/* card */
 fieldset {
     position: relative;
     border: none;
@@ -231,7 +215,6 @@ fieldset > p {
     margin-bottom: 16px;
 }
 
-/* "View All" link on a card */
 .viewall {
     position: absolute;
     top: 26px;
@@ -241,11 +224,22 @@ fieldset > p {
     color: #0d9488;
 }
 
-.viewall:hover {
-    text-decoration: underline;
+/* tables that hold 2 or 3 cards / fields side by side */
+#cardstable, #formtable, #accounttable {
+    table-layout: fixed;
+    border-collapse: separate;
+    border-spacing: 16px 0;
+    margin: 0 -16px;
+    width: calc(100% + 32px);
 }
 
-/* Forms inside cards */
+#cardstable > tbody > tr > td,
+#formtable > tbody > tr > td,
+#accounttable > tbody > tr > td {
+    vertical-align: top;
+}
+
+/* ---------- Form fields ---------- */
 label {
     display: block;
     font-size: 10px;
@@ -254,7 +248,9 @@ label {
     margin-bottom: 6px;
 }
 
-select {
+select, textarea,
+input[type="text"], input[type="email"], input[type="tel"],
+input[type="password"], input[type="number"], input[type="date"] {
     width: 100%;
     padding: 12px 14px;
     margin-bottom: 16px;
@@ -265,15 +261,24 @@ select {
     font-weight: 500;
     color: #1e293b;
     outline: none;
-    cursor: pointer;
 }
 
-select:focus {
+select:focus, textarea:focus, input:focus {
     border-color: #0d9488;
 }
 
-/* Buttons (dark navy by default) */
-input[type="button"] {
+::placeholder {
+    color: #94a3b8;
+    font-weight: 400;
+}
+
+.error {
+    color: red;
+    font-size: 15px;
+}
+
+/* ---------- Buttons ---------- */
+input[type="button"], input[type="submit"] {
     background-color: #162a45;
     color: #ffffff;
     border: 1px solid #162a45;
@@ -282,33 +287,37 @@ input[type="button"] {
     font-size: 12px;
     font-weight: 600;
     cursor: pointer;
-    transition: background-color 0.2s ease;
 }
 
-input[type="button"]:hover {
+input[type="button"]:hover, input[type="submit"]:hover {
     background-color: #0f1d33;
 }
 
-input[type="button"].btnteal {
+input.btnteal {
     background-color: #269fb1;
     border-color: #269fb1;
 }
 
-input[type="button"].btnteal:hover {
+input.btnteal:hover {
     background-color: #1e7a8c;
 }
 
-input[type="button"].btnlight {
+input.btnlight {
     background-color: #ffffff;
     border-color: #e2e8f0;
     color: #334155;
 }
 
-input[type="button"].btnlight:hover {
+input.btnlight:hover {
     background-color: #f1f5f9;
 }
 
-/* Data tables */
+.btnfull {
+    width: 100%;
+    margin-top: 4px;
+}
+
+/* ---------- Data table ---------- */
 .datatable {
     width: 100%;
     border: 1px solid #f1f5f9;
@@ -316,28 +325,26 @@ input[type="button"].btnlight:hover {
     border-collapse: separate;
     border-spacing: 0;
     overflow: hidden;
-
-    th {
-        background-color: #f8fafc;
-        text-align: left;
-        padding: 14px 20px;
-        font-size: 9px;
-        font-weight: 600;
-        text-transform: uppercase;
-        letter-spacing: 0.6px;
-        color: #64748b;
-    }
-
-    td {
-        text-align: left;
-        padding: 16px 20px;
-        font-size: 11px;
-        color: #1e293b;
-        border-top: 1px solid #f1f5f9;
-    }
 }
 
-/* Status badges */
+.datatable th {
+    background-color: #f8fafc;
+    text-align: left;
+    padding: 14px 20px;
+    font-size: 9px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+    color: #64748b;
+}
+
+.datatable td {
+    padding: 16px 20px;
+    font-size: 11px;
+    border-top: 1px solid #f1f5f9;
+}
+
+/* ---------- Status badges ---------- */
 .status {
     display: inline-block;
     padding: 3px 10px;
@@ -346,37 +353,32 @@ input[type="button"].btnlight:hover {
     font-weight: 600;
 }
 
-.status.approved {
+.approved, .completed {
     background-color: #d1fae5;
     color: #047857;
 }
 
-.status.pending {
+.pending {
     background-color: #fef3c7;
     color: #b45309;
 }
 
-.status.inprogress {
+.inprogress {
     background-color: #dbeafe;
     color: #1d4ed8;
 }
 
-.status.scheduled {
+.scheduled {
     background-color: #e0f2fe;
     color: #0369a1;
 }
 
-.status.completed {
-    background-color: #d1fae5;
-    color: #047857;
-}
-
-.status.delayed {
+.delayed {
     background-color: #fee2e2;
     color: #b91c1c;
 }
 
-/* Stat cards row (Manager and Admin pages) */
+/* ---------- Small number cards (manager and admin) ---------- */
 #statstable {
     table-layout: fixed;
     border-collapse: separate;
@@ -392,73 +394,85 @@ input[type="button"].btnlight:hover {
     border-radius: 10px;
     border-left: 3px solid #cbd5e1;
     box-shadow: 0 2px 12px rgba(15, 23, 42, 0.06);
-
-    .staticon {
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        width: 32px;
-        height: 32px;
-        margin-right: 10px;
-        border-radius: 8px;
-        font-size: 14px;
-        color: #ffffff;
-        vertical-align: middle;
-    }
-
-    div {
-        display: inline-block;
-        vertical-align: middle;
-    }
-
-    .statlabel {
-        font-size: 10px;
-        color: #64748b;
-    }
-
-    .statnumber {
-        font-size: 22px;
-        font-weight: 700;
-        color: #0f172a;
-    }
-
-    .statarrow {
-        position: absolute;
-        top: 8px;
-        right: 12px;
-        font-size: 10px;
-        color: #cbd5e1;
-    }
 }
 
-.statcard.blue {
-    border-left-color: #3b82f6;
+.staticon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 32px;
+    height: 32px;
+    margin-right: 10px;
+    border-radius: 8px;
+    font-size: 14px;
+    color: #ffffff;
+    vertical-align: middle;
 }
 
-.statcard.blue .staticon {
-    background-color: #3b82f6;
+.statcard div {
+    display: inline-block;
+    vertical-align: middle;
 }
 
-.statcard.green {
-    border-left-color: #10b981;
+.statlabel {
+    font-size: 10px;
+    color: #64748b;
 }
 
-.statcard.green .staticon {
-    background-color: #10b981;
+.statnumber {
+    font-size: 22px;
+    font-weight: 700;
+    color: #0f172a;
 }
 
-.statcard.red {
-    border-left-color: #ef4444;
+.statarrow {
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    font-size: 10px;
+    color: #cbd5e1;
 }
 
-.statcard.red .staticon {
-    background-color: #ef4444;
+.blue { border-left-color: #3b82f6; }
+.green { border-left-color: #10b981; }
+.red { border-left-color: #ef4444; }
+.orange { border-left-color: #f59e0b; }
+.teal { border-left-color: #14b8a6; }
+
+.blue .staticon { background-color: #3b82f6; }
+.green .staticon { background-color: #10b981; }
+.red .staticon { background-color: #ef4444; }
+.orange .staticon { background-color: #f59e0b; }
+.teal .staticon { background-color: #14b8a6; }
+
+/* ---------- Page switcher (bottom) ---------- */
+#pageswitcher {
+    position: fixed;
+    bottom: 8px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 4px;
+    padding: 6px;
+    background-color: #162a45;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(15, 23, 42, 0.25);
 }
 
-.statcard.orange {
-    border-left-color: #f59e0b;
+#pageswitcher a {
+    padding: 8px 14px;
+    border-radius: 8px;
+    font-size: 10px;
+    font-weight: 600;
+    color: #cbd5e1;
+    white-space: nowrap;
 }
 
-.statcard.orange .staticon {
-    background-color: #f59e0b;
+#pageswitcher a:hover {
+    color: #ffffff;
+}
+
+#pageswitcher .current {
+    background-color: #ffffff;
+    color: #0f172a;
 }
