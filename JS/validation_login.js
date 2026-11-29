@@ -1,5 +1,5 @@
 function validateLogin(form) {
-    const email = form.user_mail.value;
+    const mail = form.user_mail.value;
     const password = form.user_password.value;
 
     const error1 = document.getElementById("error1");
@@ -11,10 +11,10 @@ function validateLogin(form) {
 
     const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
 
-    if (email === "") {
+    if (mail === "") {
         error1.innerHTML = "Email is required.";
         isValid = false;
-    } else if (!regex.test(email)) {
+    } else if (!regex.test(mail)) {
         error1.innerHTML = "Please enter a valid email address.";
         isValid = false;
     }
