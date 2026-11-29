@@ -62,6 +62,28 @@ function validateReg(form) {
     } else if (!/^[\x20-\x7E\u00A0-\uFFFF]+$/.test(password)) {
         error4.innerHTML = "Password contains invalid characters.";
         isValid = false;
+    } else if (password) {
+        const uppercaseRegex = /[A-Z]/;
+        const lowercaseRegex = /[a-z]/;
+        const digitRegex = /\d/;
+        const specialCharRegex = /[!@#$%^&*(),.?":{}|<>]/;
+        
+        if (!uppercaseRegex.test(password)) {
+            error4.innerHTML = "New password must contain at least one uppercase letter.";
+            isValid = false;
+        }
+        if (!lowercaseRegex.test(password)) {
+            error4.innerHTML = "New password must contain at least one lowercase letter.";
+            isValid = false;
+        }
+        if (!digitRegex.test(password)) {
+            error4.innerHTML = "New password must contain at least one digit.";
+            isValid = false;
+        }
+        if (!specialCharRegex.test(password)) {
+            error4.innerHTML = "New password must contain at least one special character.";
+            isValid = false;
+        }
     }
 
     // Check Confirm Password
