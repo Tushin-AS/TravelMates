@@ -13,11 +13,6 @@ function updateStatus(form) {
 
     if (selectedPackage === "") {
 
-    
-    isValid = true;
-
-    if (selectedPackage === "") {
-
         error1.innerHTML = "Please select a package.";
         isValid = false;
     }

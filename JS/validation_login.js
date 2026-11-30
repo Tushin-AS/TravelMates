@@ -2,35 +2,45 @@ function validateLogin(form) {
     const mail = form.user_mail.value;
     const password = form.user_password.value;
 
-    const error1 = document.getElementById("error1");
-    const error2 = document.getElementById("error2");
-    error1.innerHTML = "";
-    error2.innerHTML = "";
+    const error1 = document.createElement("span");
+    const error2 = document.createElement("span");
+
+    error1.className = "error";
+    error2.className = "error";
+
 
     let isValid = true;
 
     const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
 
     if (mail === "") {
-        error1.innerHTML = "Email is required.";
+        error1.textContent = "Email is required.";
         isValid = false;
     } else if (!regex.test(mail)) {
-        error1.innerHTML = "Please enter a valid email address.";
+        error1.textContent = "Please enter a valid email address.";
         isValid = false;
     }
 
     if (password === "") {
-        error2.innerHTML = "Password is required.";
+        error2.textContent = "Password is required.";
         isValid = false;
     } else if (password.length < 8) {
-        error2.innerHTML = "Password must be at least 8 characters long.";
+        error2.textContent = "Password must be at least 8 characters long.";
         isValid = false;
     } else if (password != password.trim()) {
-        error2.innerHTML = "Password cannot have spaces.";
+        error2.textContent = "Password cannot have spaces.";
         isValid = false;
     } else if (!/^[\x20-\x7E\u00A0-\uFFFF]+$/.test(password)) {
-        error2.innerHTML = "Password contains invalid characters.";
+        error2.textContent = "Password contains invalid characters.";
         isValid = false;
+    }
+
+    // Insert Span
+    if (error1.textContent) {
+        form.user_mail.insertAdjacentElement("beforebegin", error1);
+    }
+    if (error2.textContent) {
+        form.user_password.insertAdjacentElement("beforebegin", error2);
     }
 
     return isValid;
