@@ -1,3 +1,4 @@
+
 <!DOCTYPE html>
 <html lang="en">
     <head>
@@ -7,6 +8,7 @@
         <title>Tourist Dashboard</title>
     </head>
     <body>
+
         <div id="dashboardoption">
             <div id="brand">
                 <h1 id="logo">T</h1>
@@ -36,6 +38,7 @@
                 <h4>Overview</h4>
                 <h3>Tourist Dashboard</h3>
             </div>
+
             <div id="headeruser">
                 <input type="button" id="notifybtn" value="&#9776;" title="Notifications">
                 <span class="avatar">T</span>
@@ -53,36 +56,42 @@
                         <fieldset id="searchcard">
                             <legend>Find Your Next Journey</legend>
                             <p>Search Tours</p>
-                            <table id="searchtable">
-                                <form method="get" onsubmit="return search(this);" novalidate>
+
+                            <form method="get" onsubmit="return search(this);" novalidate>
+
+                                <table id="searchtable">
                                     <tr>
                                         <td><label for="destination">Destination</label></td>
                                         <td><label for="max_budget">Max Budget</label></td>
                                         <td></td>
                                     </tr>
+
                                     <tr>
                                         <td>
                                             <select name="destination" id="destination">
-                                                <option value="">All Destinations</option>
+                                                <option value="">Select Destination</option>
                                                 <option value="bali">Bali, Indonesia</option>
                                                 <option value="switzerland">Switzerland</option>
                                                 <option value="thailand">Thailand</option>
                                             </select>
                                         </td>
+
                                         <td>
                                             <select name="max_budget" id="max_budget">
-                                                <option value="">Any Budget</option>
+                                                <option value="">Select Budget</option>
                                                 <option value="500">Under $500</option>
                                                 <option value="800">Under $800</option>
                                                 <option value="1000">Under $1000</option>
                                             </select>
                                         </td>
+
                                         <td>
                                             <input type="submit" id="searchbtn" value="Search">
                                         </td>
                                     </tr>
-                                </form>
-                            </table>
+                                </table>
+
+                            </form>
                         </fieldset>
                     </td>
                 </tr>
@@ -92,6 +101,7 @@
                         <fieldset id="populartours">
                             <legend>Discover</legend>
                             <p>Popular Tours</p>
+
                             <table class="datatable">
                                 <thead>
                                     <tr>
@@ -101,6 +111,7 @@
                                         <th>Duration</th>
                                     </tr>
                                 </thead>
+
                                 <tbody>
                                     <tr>
                                         <td>Bali Adventure</td>
@@ -108,12 +119,14 @@
                                         <td>$499</td>
                                         <td>5 Days</td>
                                     </tr>
+
                                     <tr>
                                         <td>Swiss Alps Escape</td>
                                         <td>Switzerland</td>
                                         <td>$899</td>
                                         <td>7 Days</td>
                                     </tr>
+
                                     <tr>
                                         <td>Thailand Explorer</td>
                                         <td>Thailand</td>
@@ -131,6 +144,7 @@
                         <fieldset id="recentbookings">
                             <legend>Your Activity</legend>
                             <p>My Recent Bookings</p>
+
                             <table class="datatable">
                                 <thead>
                                     <tr>
@@ -141,25 +155,26 @@
                                     </tr>
                                 </thead>
                                 <tbody>
-                                    <!-- <tr>
+                                    <tr>
                                         <td>Bali Adventure</td>
-                                        <td>12 May 2024</td>
-                                        <td><span class="status approved">Approved</span></td>
+                                        <td>2024-05-10</td>
+                                        <td>Confirmed</td>
                                         <td>$499</td>
                                     </tr>
+
                                     <tr>
                                         <td>Swiss Alps Escape</td>
-                                        <td>10 Jun 2024</td>
-                                        <td><span class="status pending">Pending</span></td>
+                                        <td>2024-06-15</td>
+                                        <td>Pending</td>
                                         <td>$899</td>
                                     </tr>
+
                                     <tr>
                                         <td>Thailand Explorer</td>
-                                        <td>22 Jun 2024</td>
-                                        <td><span class="status pending">Pending</span></td>
+                                        <td>2024-07-20</td>
+                                        <td>Cancelled</td>
                                         <td>$699</td>
-                                    </tr> -->
-                                </tbody>
+                                    </tr>
                             </table>
                         </fieldset>
                     </td>
@@ -167,6 +182,7 @@
             </table>
         </div>
 
-        <script src="validate_tourist_dash.js"></script>
+        <script src="/JS/validate_tourist_dash.js"></script>
+
     </body>
 </html>
