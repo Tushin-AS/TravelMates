@@ -7,6 +7,10 @@ function updateProfile(form) {
     const error2 = document.getElementById("error2");
     const error3 = document.getElementById("error3");
 
+    error1.innerHTML = "";
+    error2.innerHTML = "";
+    error3.innerHTML = "";
+
     let isValid = true;
     const regex = /^[a-zA-Z0-9.!#$%&'*+/=?^_`{|}~-]+@[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?(?:\.[a-zA-Z0-9](?:[a-zA-Z0-9-]{0,61}[a-zA-Z0-9])?)*$/;
 
@@ -52,6 +56,10 @@ function updatePassword(form) {
     const error4 = document.getElementById("error4");
     const error5 = document.getElementById("error5");
     const error6 = document.getElementById("error6");
+
+    error4.innerHTML = "";
+    error5.innerHTML = "";
+    error6.innerHTML = "";
 
     let isValid = true;
 

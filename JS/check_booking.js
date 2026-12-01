@@ -7,6 +7,10 @@ function checkBooking(form) {
     const error2 = document.getElementById("error2");
     const error3 = document.getElementById("error3");
 
+    error1.innerHTML = "";
+    error2.innerHTML = "";
+    error3.innerHTML = "";
+
     let isValid = true;
 
     // Check Package
