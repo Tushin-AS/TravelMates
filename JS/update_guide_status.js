@@ -24,4 +24,3 @@ function updateStatus(form) {
 
     return isValid;
 }
-}
