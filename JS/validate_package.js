@@ -15,6 +15,14 @@ function checkPackage(form) {
     const error6 = document.getElementById("error6");
     const error7 = document.getElementById("error7");
 
+    error1.innerHTML = "";
+    error2.innerHTML = "";
+    error3.innerHTML = "";
+    error4.innerHTML = "";
+    error5.innerHTML = "";
+    error6.innerHTML = "";
+    error7.innerHTML = "";
+
     let isValid = true;
 
     // Check Package Name
