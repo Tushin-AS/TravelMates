@@ -6,6 +6,12 @@ function validateReg(form) {
     const confirm_password = form.confirm_password.value;
     const role = form.role.value;
 
+    // Remove old error
+    const oldErrors = form.querySelectorAll(".error");
+    for (let i = 0; i < oldErrors.length; i++) {
+        oldErrors[i].remove();
+    }
+
     const error1 = document.createElement("span");
     const error2 = document.createElement("span");
     const error3 = document.createElement("span");

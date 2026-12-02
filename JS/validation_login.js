@@ -2,6 +2,12 @@ function validateLogin(form) {
     const mail = form.user_mail.value;
     const password = form.user_password.value;
 
+    // Remove old error
+    const oldErrors = form.querySelectorAll(".error");
+    for (let i = 0; i < oldErrors.length; i++) {
+        oldErrors[i].remove();
+    }
+
     const error1 = document.createElement("span");
     const error2 = document.createElement("span");
 
@@ -42,5 +48,18 @@ function validateLogin(form) {
         form.user_password.insertAdjacentElement("beforebegin", error2);
     }
 
-    return isValid;
+    // Next page, Dashboard
+    if (isValid) {
+       if (mail === "admin@email.com") {
+            window.location.href = "admin_page.html";
+        } else if (mail === "manager@email.com") {
+            window.location.href = "manager_dashboard.html";
+        } else if (mail === "guide@email.com") {
+            window.location.href = "tourguide_dashboard.html";
+        } else {
+            window.location.href = "tourrist_dashboard.html";
+        }
+    }
+
+    return false;
 }
